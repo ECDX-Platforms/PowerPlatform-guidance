@@ -14,6 +14,12 @@ with one Power Platform SPN service connection per environment: `pp-dev`, `pp-te
 
 ## Setup per project
 
+**Safety:** This starter does not verify that the selected Azure DevOps environment and service
+connection point to the same Dataverse organisation. Azure DevOps may create a missing environment
+without the checks you intended. Create and protect the environments and service connections first,
+restrict environment creation and pipeline access, and verify the target mapping and configured checks
+before use. The YAML alone does not establish an approval gate.
+
 1. Copy this folder into the project repo.
 2. Set the `solutionName` parameter at queue time, e.g. `contoso_CustomerPortal`; change its default
    in the copied pipeline if useful.
