@@ -15,7 +15,8 @@ with one Power Platform SPN service connection per environment: `pp-dev`, `pp-te
 ## Setup per project
 
 1. Copy this folder into the project repo.
-2. Set `SolutionName` in the variables block, e.g. `contoso_CustomerPortal`.
+2. Set the `solutionName` parameter at queue time, e.g. `contoso_CustomerPortal`; change its default
+   in the copied pipeline if useful.
 3. Create all three SPN service connections (`pp-dev`, `pp-test`, `pp-prod`) and grant each access to
    its environment. `pp-dev` needs export rights, so it is not optional: the first task in the
    pipeline fails without it.

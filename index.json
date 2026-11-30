@@ -3813,28 +3813,28 @@
           "anchor": "setup-per-project",
           "heading": "Setup per project",
           "start_line": 15,
-          "end_line": 24,
+          "end_line": 25,
           "subsections": []
         },
         {
           "anchor": "what-this-pipeline-actually-deploys",
           "heading": "What this pipeline actually deploys",
-          "start_line": 25,
-          "end_line": 43,
+          "start_line": 26,
+          "end_line": 44,
           "subsections": []
         },
         {
           "anchor": "rules",
           "heading": "Rules",
-          "start_line": 44,
-          "end_line": 53,
+          "start_line": 45,
+          "end_line": 54,
           "subsections": []
         },
         {
           "anchor": "when-not-to-hand-roll-yaml",
           "heading": "When not to hand-roll YAML",
-          "start_line": 54,
-          "end_line": 60,
+          "start_line": 55,
+          "end_line": 61,
           "subsections": []
         }
       ],
@@ -3849,19 +3849,19 @@
           "level": 2,
           "text": "What this pipeline actually deploys",
           "anchor": "what-this-pipeline-actually-deploys",
-          "line": 25
+          "line": 26
         },
         {
           "level": 2,
           "text": "Rules",
           "anchor": "rules",
-          "line": 44
+          "line": 45
         },
         {
           "level": 2,
           "text": "When not to hand-roll YAML",
           "anchor": "when-not-to-hand-roll-yaml",
-          "line": 54
+          "line": 55
         }
       ]
     },

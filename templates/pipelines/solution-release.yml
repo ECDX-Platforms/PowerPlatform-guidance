@@ -8,6 +8,11 @@
 trigger: none   # manual, or triggered by a CI artifact
 
 parameters:
+- name: solutionName
+  displayName: Solution unique name
+  type: string
+  default: contoso_MySolution
+
 - name: environment
   displayName: Target environment
   type: string
@@ -15,8 +20,7 @@ parameters:
 
 variables:
   # The only per-project knobs: solution name, dev environment URL, service connections.
-  SolutionName: 'contoso_MySolution'
-  DevEnvironmentUrl: 'https://{org}-fi-dev.crm4.dynamics.com'
+  SolutionName: ${{ parameters.solutionName }}
   ${{ if eq(parameters.environment, 'test') }}:
     ServiceConnection: 'pp-test'
   ${{ if eq(parameters.environment, 'prod') }}:
